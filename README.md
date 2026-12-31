@@ -1,7 +1,7 @@
 [README.md](https://github.com/user-attachments/files/37051558/README.md)
 <div align="center">
 
-<img src="assets/icon.png" width="120" alt="Arix">
+
 
 # Arix
 
